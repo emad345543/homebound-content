@@ -1,0 +1,73 @@
+نماذج من Sketchfab أرسلها عماد. الرخص تتطلب ذكر اسم المؤلف داخل اللعبة أو صفحتها.
+Models from Sketchfab (sent by Emad). Attribution required.
+
+tree_pine.glb  "Pine tree" by Andriy Shekh (https://sketchfab.com/sheh5262) — CC-BY-4.0
+deer.glb       by WildMesh 3D (https://sketchfab.com/WildMesh_3D) — CC-BY-NC-4.0 (غير تجاري)
+rabbit.glb     by WildMesh 3D (https://sketchfab.com/WildMesh_3D) — CC-BY-NC-4.0 (غير تجاري)
+sparrow.glb    "Animated sparrow" by AnimalMesh 3D (https://sketchfab.com/AnimalMesh3D) — CC-BY-4.0
+
+door_glade.glb — "A door in the glade" by Doink (https://sketchfab.com/Doinkoloink), CC-BY-4.0
+  https://sketchfab.com/3d-models/a-door-in-the-glade-477ab51144634f80b80de005c1b1eee9
+  Change: materials switched from unlit to lit so the door darkens at night.
+water_bottle.glb — "Plastic Water Bottle" by Jeremy E. Grayson (https://sketchfab.com/JeremyGrayson), CC-BY-4.0
+  https://sketchfab.com/3d-models/plastic-water-bottle-efa1c4c1f2a947659ded2e61e20eff31
+wolf.glb — "Wolf with Animations" by 3DHaupt (https://sketchfab.com/dennish2010), CC-BY-NC-SA-4.0 (غير تجاري، المشاركة بالمثل)
+  https://sketchfab.com/3d-models/wolf-with-animations-f3769a474a714ebbbaca0d97f9b0a5a0
+  Change: spec-gloss materials converted to metal-rough (file size), display ground plane removed, albedo brightened.
+wolf_pup.glb — "Baby Wolf" by MAXDESIGN-3D (https://sketchfab.com/MAXDESIGN), CC-BY-4.0
+  https://sketchfab.com/3d-models/baby-wolf-abbc029879e84f3ab63959f13fb7c181
+knife.glb — "Knife" by CG Lab34 (https://sketchfab.com/tuandesigner.mtc), CC-BY-4.0
+  https://sketchfab.com/3d-models/knife-8374ea78a11c4be5a2f145448c17c90e
+rope.glb — "Rope LowPoly Model With Texture" by Md.saifulislam (https://sketchfab.com/saifulislambdf), CC-BY-4.0
+  https://sketchfab.com/3d-models/rope-lowpoly-model-with-texture-15977d73f37b424fa02022fa0852f6fe
+water_crane.glb — "Water Crane" by gav (https://sketchfab.com/gav11), CC-BY-ND-4.0 — used unmodified.
+  https://sketchfab.com/3d-models/water-crane-4a869ac96c5b45d4804b8dcdfb61bf2b
+leather_bag.glb — "Leather Bag" by Nik_kale (https://sketchfab.com/Nik_kale), CC-BY-4.0
+  https://sketchfab.com/3d-models/leather-bag-7e57e4fdb17341cc95079c348d6f07b3
+  Change: simplified with gltfpack (387k -> 23k triangles).
+carpet.glb — "Navajo Style Carpet" by ARTEL_3D (https://sketchfab.com/artel_3D), CC-BY-4.0
+  https://sketchfab.com/3d-models/navajo-style-carpet-6e1af2202ec340b0ac12dafaa15de1ac
+hunter_journal.glb  "Old book" by KIFIR (https://sketchfab.com/kifir) — CC-BY-4.0
+  https://sketchfab.com/3d-models/paladins-book-ancient-knights-secrets-07bc6364101c4bd4adaa3d0cee1aaa3e
+bear_trap.glb — "Bear Trap | Hello Neighbor" by Viktor™ (https://sketchfab.com/miguelmoreno2009), CC-BY-4.0
+  https://sketchfab.com/3d-models/bear-trap-hello-neighbor-31dac70f00c446949f08ee241b7a06a6
+home_house.glb — "Old Russian house" by Yury Misiyuk (https://sketchfab.com/Tim0), CC-BY-4.0 (scaled, doors made interactive)
+  https://sketchfab.com/3d-models/old-russian-house-fe85536dad8e4a27b711a369a29921cf
+tree_oak.scn (from "Stylized Tree") by yonimantz (https://sketchfab.com/yonimantz09) — CC-BY-4.0
+tree_broad_0..2.scn (from "Tree Animate") by RandyGF (https://sketchfab.com/RandyGF) — CC-BY-4.0
+log_fallen.scn (from "Mossy tree trunk") by suborboi (https://sketchfab.com/suborboi) — CC-BY-4.0
+tree_dead.scn (from "Skovfogedegen oak tree") by Rigsters (https://sketchfab.com/rigsters) — CC-BY-4.0
+
+# البحيرة الكبرى (رصيف الصياد) — scripts/world/lake_site.gd
+lake_pier.glb — "Wooden Pier_22_MB" by Mehdi Shahsavan (https://sketchfab.com/ahmagh2e), CC-BY-4.0 (one walkway module reused along the dock)
+  https://sketchfab.com/3d-models/wooden-pier-22-mb-5ef5b1a858f34583858c0b711d569573
+lake_rowboat.glb — "Old Rowboat" by TooManyDemons (https://sketchfab.com/toomanydemons), CC-BY-4.0
+  https://sketchfab.com/3d-models/old-rowboat-9922d5678af84adeb1c9b479856446ca
+lake_old_boat.glb — "Old Boat" by donnichols (https://sketchfab.com/donnichols), CC-BY-4.0
+  https://sketchfab.com/3d-models/old-boat-a9ce4ca0cac14f448c72bb94ad193437
+lake_shack.glb — "Wooden Shack" by Dominic Baker (https://sketchfab.com/Domuk), CC-BY-4.0
+  https://sketchfab.com/3d-models/wooden-shack-b0bc474f7803488dbe0fa5aeef2e9ace
+lake_lantern.glb — "Old Lantern" by TunZharif (https://sketchfab.com/tunzharif), CC-BY-4.0
+  https://sketchfab.com/3d-models/old-lantern-685ae71072744c459e74d9e7a17766a0
+lake_logpile.glb — "Log Pile (Game Ready / 2K PBR)" by Meerschaum Digital (https://sketchfab.com/meerschaumdigital), CC-BY-4.0
+  https://sketchfab.com/3d-models/log-pile-game-ready-2k-pbr-3f4205a30a7d4adda50c775fb8cce06c
+lake_reeds.glb — "Reed Plants Pack" by Nicholas-3D (https://sketchfab.com/Nicholas01), CC-BY-4.0
+  https://sketchfab.com/3d-models/reed-plants-pack-bc77ea5218e44f2dbc23b2a4aef0c898
+lake_cattail.glb — "Cattail Plant" by SXuno (https://sketchfab.com/sxuno), CC-BY-4.0
+  https://sketchfab.com/3d-models/cattail-plant-c50630051edd4a7daa9708f6b31c021f
+lake_fish_supplies.glb — "Fishing Supplies Set" by FrodoUndead (https://sketchfab.com/FrodoUndead), CC-BY-4.0
+  https://sketchfab.com/3d-models/fishing-supplies-set-8742c7af23584443a42c24e52d25b60c
+lake_barrels.glb — "Wooden Barrels" by MaX3Dd (https://sketchfab.com/MaX3Dd), CC-BY-4.0
+  https://sketchfab.com/3d-models/wooden-barrels-b6e4ad5bcfcb4e58a0511040e888ddd3
+lake_heron.glb — "Great blue heron" by Fayer Wildlife 3D (https://sketchfab.com/faerbogdan99), CC-BY-4.0
+  https://sketchfab.com/3d-models/great-blue-heron-52cffc22bf2441468739ac3ba6d599aa
+fish_trout.glb — "Trout Fish Animated" by Sba Stuff (https://sketchfab.com/sbastuff), CC-BY-4.0 (caught fish and jumping school fish)
+  https://sketchfab.com/3d-models/trout-fish-animated-4fa0cb7afc004d65bd49f406bffd5b2b
+tool_spear.glb — "Spear - Stone Age/Primal" by Faust_D_Readfull, CC-BY-4.0 (held/thrown/pickup spear)
+  https://sketchfab.com/3d-models/ee07f678f5b349f88fad2964d594d26a
+tool_bow.glb — "Wooden Bow Free" by Red_Ilya, CC-BY-4.0
+  https://sketchfab.com/3d-models/a762abcffc27478caf19dfaac086485d
+tool_arrow.glb — "CC0 - Wooden Arrow" by plaggy, CC0
+  https://sketchfab.com/3d-models/cab3cc4e956e469db3b9e431110fbbcd
+tool_stone_knife.glb — "Primal Stone Dagger" by DopamineWarlock, CC-BY-4.0
+  https://sketchfab.com/3d-models/f580d77a17fa4d7da05dad0928d0bedd
