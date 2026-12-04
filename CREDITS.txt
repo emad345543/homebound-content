@@ -71,3 +71,14 @@ tool_arrow.glb — "CC0 - Wooden Arrow" by plaggy, CC0
   https://sketchfab.com/3d-models/cab3cc4e956e469db3b9e431110fbbcd
 tool_stone_knife.glb — "Primal Stone Dagger" by DopamineWarlock, CC-BY-4.0
   https://sketchfab.com/3d-models/f580d77a17fa4d7da05dad0928d0bedd
+
+# عالم الأشباح (2026-12-04)، كلها CC-BY-4.0 من Sketchfab
+ghost_child.glb — "Puppet Kid (Free Demo)" by joaobaltieri — https://sketchfab.com/3d-models/puppet-kid-free-demo-b30af4c13ef64e9cab15cf2bd437a435
+gw_bell.glb — "Bell" by jQueary — https://sketchfab.com/3d-models/bell-897bc8230df54a1cad474492771880d8
+gw_chest.glb — "Fancy Wooden Chest" by BenDelamore — https://sketchfab.com/3d-models/fancy-wooden-chest-2746670e557b4241ae394957f913b668
+gw_clock.glb — "Old Wooden Grandfather Clock" by Toni García Vilche — https://sketchfab.com/3d-models/old-wooden-grandfather-clock-f1f101f7873c448981dc59e9c2b8d22e
+gw_swings.glb — "Abandoned Playground" by sergeilihandristov — https://sketchfab.com/3d-models/abandoned-playground-fee40d7bf3e24de5b694d7aa3486066a
+gw_rabbit_toy.glb — "Hopping Rabbit Wooden Toy" by trinityscsp — https://sketchfab.com/3d-models/hopping-rabbit-wooden-toy-28c5055818a64b529660ed4261040f73
+gw_teddy.glb — "Teddy bears" by hectopod — https://sketchfab.com/3d-models/teddy-bears-e84b12b4ac20402aaf4d40f2219cd0e2
+gw_doll.glb — "Porcelain Polly" by archmage40 — https://sketchfab.com/3d-models/porcelain-polly-9ef34eb03f0a42978b3a9d20f0f8f389
+gw_rocking_horse.glb — "Rocking Toy" by Alex Petuhov — https://sketchfab.com/3d-models/rocking-toy-5168ce9d45a3401ea6fe4d92f17bb332

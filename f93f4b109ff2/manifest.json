@@ -1,0 +1,27 @@
+{
+ "version": "f93f4b109ff2",
+ "size": 169515824,
+ "sha256": "f93f4b109ff2415964f6c4ca409a185f79b3c5bb35dd04350119b4fb7ac5a1dd",
+ "parts": [
+  {
+   "name": "part_000",
+   "size": 45000000,
+   "sha256": "8b9ad1c0e7b68a253798ee050e38efcad2958fc267e07dd7bc6f3f8746256a5c"
+  },
+  {
+   "name": "part_001",
+   "size": 45000000,
+   "sha256": "c605da8e30270490ab5d447f0bdf30343c807e58752521da3f01f99a912d501a"
+  },
+  {
+   "name": "part_002",
+   "size": 45000000,
+   "sha256": "0e1ed01db4b815c3980201d127a1a6a6efdb5ba57eb77effe5d43028b750d098"
+  },
+  {
+   "name": "part_003",
+   "size": 34515824,
+   "sha256": "a5c5a0cdcaa33b442094e938f6794730f81cbf8ecbf1c4a080283b3d5a33e9fa"
+  }
+ ]
+}
