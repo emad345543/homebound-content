@@ -1,0 +1,52 @@
+{
+ "version": "1d0ca94f3455",
+ "size": 393483840,
+ "sha256": "1d0ca94f3455c28e4941f71d1074ad4dbc5f285f9c5badb5734b6f9a90fdecda",
+ "parts": [
+  {
+   "name": "part_000",
+   "size": 45000000,
+   "sha256": "2dde6b990bc258fa0169eb8d932ecd7147ce9abe769214320436532caf52e03d"
+  },
+  {
+   "name": "part_001",
+   "size": 45000000,
+   "sha256": "4a5783dc886360e5ac6123e48a7a384dab43c3cb07930c3abe156de0c91a2bec"
+  },
+  {
+   "name": "part_002",
+   "size": 45000000,
+   "sha256": "0254446fa0f597359649a357bdf7c448b5f746cfabb48ee3996e85fbeb4a21ac"
+  },
+  {
+   "name": "part_003",
+   "size": 45000000,
+   "sha256": "dd9cf0a15d8dcf53b150e4ac0db270c5356e2d135620dfa5d58d8e172273586d"
+  },
+  {
+   "name": "part_004",
+   "size": 45000000,
+   "sha256": "dc184c0168568e39ff68236e221431eab89c665212d94f74c480992b0cb492d5"
+  },
+  {
+   "name": "part_005",
+   "size": 45000000,
+   "sha256": "347d6b0bf578370e0d46734c65c71ee3fbdc48d076f8e32d177117248949a5b1"
+  },
+  {
+   "name": "part_006",
+   "size": 45000000,
+   "sha256": "dc44e40d46be828574f46b402f90939be5dfa6f3e68d6732db7aa3127ca8b840"
+  },
+  {
+   "name": "part_007",
+   "size": 45000000,
+   "sha256": "75dd4b6519d9643ffde77e289ffcb9a1762bf4047c0a4fa564c5b2fb64072ebc"
+  },
+  {
+   "name": "part_008",
+   "size": 33483840,
+   "sha256": "540efd50a8697508423c71bd85f50df44522c7eb615043adc8a745a10c2bd74d"
+  }
+ ]
+}
